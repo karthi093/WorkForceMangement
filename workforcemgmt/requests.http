@@ -1,0 +1,9 @@
+### Assign tasks by reference
+POST http://localhost:8080/task-mgmt/assign-by-ref
+Content-Type: application/json
+
+{
+  "referenceId": "REF123",
+  "referenceType": "APPLICATION",
+  "assigneeId": "user001"
+}
